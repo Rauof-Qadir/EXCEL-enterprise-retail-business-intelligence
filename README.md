@@ -13,6 +13,9 @@
 
 ---
 
+
+## Dashboard
+![pic](screenshots/dashboard.png)
 ## Project Overview
 
 The **Enterprise Retail Business Intelligence Dashboard** is an end-to-end analytics project designed to evaluate retail sales performance, profitability, customer behavior, regional performance, product performance, inventory health, and revenue trends.
